@@ -1,0 +1,73 @@
+Privacy Policy (template)
+
+Title: Privacy Policy — UXUI Coach
+Last updated: 2025-10-06
+
+Who we are
+UXUI Coach (“we”, “us”) provides an educational assistant that coaches UX/UI topics.
+
+What we collect
+
+Account info (email or auth ID) used to identify your progress.
+
+Learning data: levels, chapters, sets completed, correctness, badges, timestamps.
+
+Technical logs from our infrastructure (e.g., Supabase Edge Functions) for security/debugging.
+
+How we use data
+
+Deliver core features: save progress, award badges, unlock levels.
+
+Improve reliability and troubleshoot issues.
+
+Communicate important service updates.
+
+Legal bases (if in EEA/UK)
+
+Contract (to provide the service).
+
+Legitimate interests (security, service improvement).
+
+Consent where required (e.g., marketing, if used).
+
+Sharing & processors
+
+OpenAI processes your prompts/responses to run the GPT.
+
+Supabase stores authentication and progress data.
+
+We do not sell personal data.
+
+Retention
+
+Progress data is kept while your account is active.
+
+You may request deletion; we’ll erase or anonymize within a reasonable period unless law requires retention.
+
+Security
+
+Data is encrypted in transit; we use role-based access and Row Level Security in Supabase.
+
+No method is 100% secure; we work to protect your data.
+
+Your rights
+
+Access, correction, deletion, portability, objection/restriction (where applicable).
+
+To exercise rights or file a complaint, contact us.
+
+Children
+
+Not intended for users under 13 (or the applicable age of digital consent in your region).
+
+International transfers
+
+Data may be processed outside your country. We use appropriate safeguards where required.
+
+Contact
+
+Email: you@yourdomain.com
+
+Changes
+
+We may update this policy; material changes will be posted with a new “Last updated” date.
